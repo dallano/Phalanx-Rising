@@ -1,1 +1,1 @@
-## dallano Changelog (2026-11-15)
+## dallano Changelog (2026-12-02)
